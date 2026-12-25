@@ -86,7 +86,24 @@
     </div>
 
     <!-- Top Minimal HUD Bar -->
-    <div class="relative z-10 flex items-center justify-between px-4 sm:px-5 pt-2.5 pb-1.5 text-[11px] sm:text-xs font-medium text-[#9ec5d6]/85 hud-label pointer-events-none">
+    <div class="relative z-10 flex items-center justify-between px-4 sm:px-5 pt-2.5 pb-1.5 text-[11px] sm:text-xs font-medium text-[#9ec5d6]/85 hud-label">
+      <div class="flex items-center gap-2 pointer-events-none">
+        <span class="text-[#9ec5d6]/55">CLEARED</span>
+        <span id="hud-cleared" class="text-[#f1f5f9] font-semibold">0000 / 0000</span>
+      </div>
+
+      <button id="btn-reset" class="subtle-btn px-2 py-0.5 rounded border border-[#9ec5d6]/15 text-[10px] tracking-widest text-[#9ec5d6]/70 cursor-pointer" title="Reset Game (R)">
+        RESET
+      </button>
+
+      <div class="flex items-center gap-2 pointer-events-none">
+        <span class="text-[#9ec5d6]/55">BALLS</span>
+        <span id="hud-balls" class="text-[#f1f5f9] font-semibold">001</span>
+      </div>
+    </div>
+
+    <!-- Main Canvas Container -->
+    <div id="canvas-wrap" class="relative flex-1 w-full min-h-0 overflow-hidden">
       <canvas id="gameCanvas"></canvas>
 
       <!-- Subtle Launch Hint Overlay -->
